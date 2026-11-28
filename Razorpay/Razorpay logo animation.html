@@ -8,8 +8,8 @@
 :root{--bg:#fff;--fg:#222;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font-family:system-ui,Arial,sans-serif}
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
-#wrap{width:min(100vw,calc(100vh*16/9 - 60px));aspect-ratio:16/9;border:1px solid #3395f0;box-sizing:border-box}
-canvas{width:100%;height:100%;display:block}
+#wrap{width:min(100vw,calc(100vh*16/9 - 60px));aspect-ratio:16/6.3;border:1px solid #3395f0;box-sizing:border-box;position:relative;overflow:hidden}
+canvas{width:100%;height:auto;display:block;position:absolute;top:50%;left:0;transform:translateY(-50%)}
 </style></head><body>
 <div id="wrap"><canvas id="cv" width="1280" height="720"></canvas></div>
 <script>
